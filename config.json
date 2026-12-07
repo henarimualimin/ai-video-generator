@@ -1,0 +1,13 @@
+{
+  "channel_profile": "channel_profile.json",
+  "current_project_file": "current_project.txt",
+  "hard_max_words": 80,
+  "history_file": "work/history/used_topics.txt",
+  "ideal_words_max": 75,
+  "ideal_words_min": 55,
+  "max_retries": 2,
+  "projects_dir": "work/projects",
+  "root": "work",
+  "target_max_seconds": 35,
+  "target_min_seconds": 28
+}

@@ -1,0 +1,51 @@
+{
+  "channel_name": "Science Channel",
+  "content": {
+    "avoid_overclaim": true,
+    "avoid_repeated_topics": true,
+    "one_video_one_question": true,
+    "research_must_be_verified": true,
+    "type": "micro-topic science mystery"
+  },
+  "duration": {
+    "target_max_seconds": 35,
+    "target_min_seconds": 28
+  },
+  "language": "id-ID",
+  "platform": "YouTube Shorts",
+  "video": {
+    "audio_codec": "aac",
+    "captions": false,
+    "fps": 30,
+    "height": 1920,
+    "subtitles": false,
+    "text_overlay": false,
+    "video_codec": "h264",
+    "watermark": false,
+    "width": 1080
+  },
+  "visual": {
+    "image_motion": true,
+    "legal_sources_only": true,
+    "scene_target": 5
+  },
+  "voice": {
+    "language_code": "id-ID",
+    "model": "gemini-3.8-flash-tts",
+    "provider": "gemini-tts",
+    "voice": "Charon"
+  },
+  "voiceover": {
+    "hard_max_words": 80,
+    "ideal_words_max": 75,
+    "ideal_words_min": 55,
+    "story_structure": [
+      "HOOK",
+      "BUILD_UP",
+      "TENSION",
+      "TWIST_SCIENCE",
+      "CLOSING"
+    ],
+    "style": "natural, conversational, cinematic documentary, mysterious"
+  }
+}

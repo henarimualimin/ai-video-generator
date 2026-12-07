@@ -1,0 +1,18 @@
+# Core pipeline
+requests>=2.31
+tavily-python>=0.5
+google-genai>=1.0
+
+# Image generation (Stable Horde client is stdlib-only; listed for clarity)
+# stable_horde.py uses only urllib + json from the standard library.
+
+# Subtitles (word-level transcription -> karaoke ASS)
+faster-whisper>=1.2
+av>=14.0
+
+# Thumbnails
+Pillow>=10.0
+
+# YouTube upload (OAuth 2.0, requests-based, no googleapiclient needed)
+google-auth>=2.0
+google-auth-oauthlib>=1.0

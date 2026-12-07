@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+ENV/
+
+# Secrets & credentials — NEVER commit these
+.env
+*.env
+client_secret.json
+token.json
+oauth_flow_state.json
+cloudflare_credentials.json
+*.session
+*.pem
+*.key
+
+# Generated media & pipeline work files
+# (assets/demo.mp4 is the one committed exception: the README demo video)
+work/
+logs/
+*.mp4
+!assets/demo.mp4
+*.mp3
+*.wav
+*.png
+*.jpg
+*.jpeg
+*.ass
+*.srt
+words.json
+current_project.txt
+upload_state.json
+thumb_rotation.json
+*.tmp
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
