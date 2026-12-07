@@ -12,6 +12,8 @@
 
 [![▶️ Watch the demo on YouTube — Nebula Kepala Kuda, generated automatically by this tool](https://img.youtube.com/vi/wvX2qqoq0Xk/maxresdefault.jpg)](https://www.youtube.com/watch?v=wvX2qqoq0Xk)
 
+👆 **Klik gambar ini untuk memutar videonya**
+
 This video was **100% generated automatically by this tool** — research → script → AI images → voiceover → subtitles → thumbnail, with zero manual editing.
 
 📥 [Download the demo MP4 (Awan Morning Glory, 31 s)](https://raw.githubusercontent.com/henarimualimin/ai-video-generator/main/assets/demo.mp4)
