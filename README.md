@@ -10,9 +10,9 @@
 
 ## 🎬 Demo — See It In Action
 
-[![▶️ Watch the demo on YouTube — Nebula Kepala Kuda, generated automatically by this tool](https://img.youtube.com/vi/wvX2qqoq0Xk/maxresdefault.jpg)](https://www.youtube.com/watch?v=wvX2qqoq0Xk)
+👆 **Click the image below to play the video**
 
-👆 **Klik gambar ini untuk memutar videonya**
+[![▶️ Watch the demo on YouTube — Nebula Kepala Kuda, generated automatically by this tool](https://img.youtube.com/vi/wvX2qqoq0Xk/maxresdefault.jpg)](https://www.youtube.com/watch?v=wvX2qqoq0Xk)
 
 This video was **100% generated automatically by this tool** — research → script → AI images → voiceover → subtitles → thumbnail, with zero manual editing.
 
