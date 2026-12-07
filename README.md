@@ -10,11 +10,11 @@
 
 ## 🎬 Demo — See It In Action
 
-![Demo video — Awan Morning Glory, generated automatically by this tool](https://raw.githubusercontent.com/henarimualimin/ai-video-generator/main/assets/demo.mp4)
+[![▶️ Watch the demo on YouTube — Nebula Kepala Kuda, generated automatically by this tool](https://img.youtube.com/vi/wvX2qqoq0Xk/maxresdefault.jpg)](https://www.youtube.com/watch?v=wvX2qqoq0Xk)
 
 This video was **100% generated automatically by this tool** — research → script → AI images → voiceover → subtitles → thumbnail, with zero manual editing.
 
-📺 [Watch more results on YouTube](https://www.youtube.com/watch?v=wvX2qqoq0Xk)
+📥 [Download the demo MP4 (Awan Morning Glory, 31 s)](https://raw.githubusercontent.com/henarimualimin/ai-video-generator/main/assets/demo.mp4)
 
 ## ✨ Features
 
