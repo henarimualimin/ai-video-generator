@@ -8,9 +8,7 @@
 [![FFmpeg](https://img.shields.io/badge/ffmpeg-required-green.svg)](https://ffmpeg.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-## 🎬 Demo — See It In Action
-
-👆 **Click the image below to play the video**
+## 🎬 Click Image To Play Video
 
 [![▶️ Watch the demo on YouTube — Nebula Kepala Kuda, generated automatically by this tool](https://img.youtube.com/vi/wvX2qqoq0Xk/maxresdefault.jpg)](https://www.youtube.com/watch?v=wvX2qqoq0Xk)
 
