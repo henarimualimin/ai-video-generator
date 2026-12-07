@@ -10,7 +10,7 @@
 
 ## 🎬 Demo — See It In Action
 
-<video src="https://raw.githubusercontent.com/henarimualimin/ai-video-generator/main/assets/demo.mp4" controls width="360"></video>
+![Demo video — Awan Morning Glory, generated automatically by this tool](https://raw.githubusercontent.com/henarimualimin/ai-video-generator/main/assets/demo.mp4)
 
 This video was **100% generated automatically by this tool** — research → script → AI images → voiceover → subtitles → thumbnail, with zero manual editing.
 
