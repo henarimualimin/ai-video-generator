@@ -1,5 +1,9 @@
 # 🎬 AI Video Generator
 
+**Results for Facebook Reels**
+
+![Results for Facebook Reels](image.jpg)
+
 **Fully automated faceless vertical video pipeline** — from a single topic idea to a publish-ready Reel / Short: research, script, AI images, TTS narration, subtitles, thumbnails, and auto-publish to Facebook Reels & YouTube Shorts. Python + FFmpeg.
 
 > **Keywords:** ai video generator · faceless video · text to video · reels automation · youtube shorts automation · ffmpeg · tts · ai images · auto subtitles
